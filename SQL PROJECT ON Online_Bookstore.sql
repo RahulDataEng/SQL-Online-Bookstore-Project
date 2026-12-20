@@ -54,6 +54,7 @@ COPY Orders(Order_ID, Customer_ID, Book_ID, Order_Date, Quantity, Total_Amount)
 FROM 'D:/SQL Project/Orders.csv' 
 CSV HEADER;
 
+-- Basic Questions :-
 
 -- 1) Retrieve all books in the "Fiction" genre:
 SELECT * FROM Books
