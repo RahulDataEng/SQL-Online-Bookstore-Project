@@ -1,4 +1,4 @@
-SQL Online Bookstore Project
+# SQL Online Bookstore Project
 
 Analysis Project Overview :-
 A comprehensive SQL data analysis project managing and analyzing operations for an online bookstore using PostgreSQL. The project covers the entire data lifecycle-from schema design and data import to basic and advanced analytical querying.
